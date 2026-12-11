@@ -1,4 +1,5 @@
 Project (Data Analysis): Bank Loan Lending Data Analytics.
+
 Project Role: Data Analyst – Financial Bank.
 Project Overview:
 A financial bank wants to utilize their available loan lending data to analyze and gain insights for financial planning. These insights from loan data provide key information for making decisions for future lending planning, managing risks and improving bank load recovery etc. Available lending data comes from another department in the form of csv data file which needs to be cleansed/prepared using SQL and loaded into Microsoft SQL server database before it can be used for visualization using Tableau. This data analytics application is a key tool for bank managers for their planning and decision making. As a data analyst, I created this end-to-end financial bank loan analysis project starting from data collection, cleansing, and preparation using SQL. Also, data visualizations are created with an interactive/dynamic dashboard using Tableau.
